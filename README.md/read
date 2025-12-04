@@ -1,0 +1,9 @@
+# Comparador de Buscas (SQLite) — Projeto Educacional
+
+Projeto simples em **PHP + HTML + CSS** (sem frameworks) que demonstra e compara três tipos de busca sobre um banco de dados **SQLite**:
+- Busca Sequencial (varredura em PHP)
+- Busca Indexada (consulta SQL usando índice em `nome`)
+- Busca por HashMap (estrutura em memória)
+
+## Estrutura de arquivos
+
